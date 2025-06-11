@@ -1,17 +1,27 @@
 # 🏠 Modular Project Planner Wiki
 
-Welcome! Navigate the current project structure and logic using the links below:
+Welcome to the Modular Project Planner Wiki: a logic-first system for building access-oriented workflows.
 
----
+This index helps you explore:
+- 📘 Current system status + logic milestones
+- 🔖 Project definitions and planning structure
+- 🧪 Creative/sandbox notes as the system evolves
+
 
 ## 📊 Project Overview & Logic Planning
 
-- [📘 Current Snapshot – What’s Locked & What’s Launching](./Current-Snapshot---What%27s-Locked-%26-What%27s-Launching)
+- [📘 Current Snapshot – What’s Locked & What’s Launching](./Current-Snapshot-‐-Establish-Foundations---Next-Steps)
 
-  - [🔖 Establish Foundations + Next Steps](./Current-Snapshot---What%27s-Locked-%26-What%27s-Launching/Establish-Foundations-%2B-Next-Steps)
+  - [🔖 Establish Foundations + Next Steps](./📄%F0%9F%94%92Docs:-Current-Snapshot-–-What’s-Locked-&-What’s-Launching)
 
 ---
 
 ## 💡 Exploratory Notes
 
-- [🧠 Scatter Notes: Hello-world](./Scatter-Notes:-Hello-world)
+- [🧠 Scatter Notes: Hello-world](./🥳👍-Scatter-Notes:-Hello‐world-🥴🫠)
+
+---
+
+## 🏠 Wiki Root
+
+- [🧊 Wiki Home](https://github.com/thinkSavag/modular-project-planner/wiki)
