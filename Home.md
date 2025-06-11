@@ -18,7 +18,7 @@ This index helps you explore:
 
 ## 💡 Exploratory Notes
 
-- [🧠 Scatter Notes: Hello-world](./🥳👍-Scatter-Notes:-Hello‐world-🥴🫠)
+- [📘 Scatter Notes: Hello-world](./🥳👍-Scatter-Notes:-Hello‐world-🥴🫠)
 
 ---
 
